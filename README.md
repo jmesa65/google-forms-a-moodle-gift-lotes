@@ -1,0 +1,47 @@
+# Google Forms a Moodle (GIFT) por lotes
+
+Hoja de control en Google Sheets para exportar **varios formularios de Google Forms a la vez** a formato GIFT (Moodle) o a una hoja de cálculo. Listas tus formularios, marcas los que quieres y exportas.
+
+Es la versión **por lotes** del proyecto [google-forms-a-moodle-gift](https://github.com/jmesa65/google-forms-a-moodle-gift), pensada para quien necesita convertir muchos cuestionarios. Aquella versión previa sigue disponible y es la adecuada para conversiones individuales o para pocos cuestionarios.
+
+Autor: [Joaquín Mesa](https://educaptic.wordpress.com/) · Licencia: [AGPL v3](LICENSE)
+
+## ¿Qué script necesito?
+
+| Necesito... | Usa |
+|---|---|
+| Convertir un formulario desde el propio Google Forms, con menú | [Versión previa](https://github.com/jmesa65/google-forms-a-moodle-gift) |
+| Convertir unos pocos formularios indicando su ID | [Versión previa](https://github.com/jmesa65/google-forms-a-moodle-gift) |
+| **Elegir de una lista y convertir muchos formularios de una vez, con una hoja de control** | **Este repositorio** |
+
+## Instalación
+
+1. Crea una hoja de cálculo nueva en Google Sheets.
+2. Ve a **Extensiones → Apps Script**, borra el contenido, pega el contenido de [`Code.gs`](Code.gs) y guarda.
+3. Recarga la hoja de cálculo. Aparecerá el menú **Formularios a Moodle**.
+4. La primera vez, Google pedirá autorización (Formularios, Drive y Hojas de cálculo).
+
+## Uso
+
+1. **Formularios a Moodle → Listar mis formularios.** Se rellena la hoja *Formularios* con todos tus formularios de Drive, los más recientes primero.
+2. Marca la casilla **Exportar** de los que quieras. Puedes filtrar por nombre con el filtro de la hoja y usar **Marcar todos los visibles**.
+3. Elige **Exportar marcados a GIFT (Moodle)** o **Exportar marcados a Hoja de cálculo**.
+4. Los archivos se guardan en la carpeta *Exportaciones Forms a Moodle* de tu Drive (o en otra que elijas con **Elegir carpeta de resultados**). Las columnas *Estado* y *Resultado* indican el resultado de cada formulario, con enlace al archivo.
+
+Si la ejecución se interrumpe por tiempo, los formularios sin procesar siguen marcados: vuelve a ejecutar la exportación para continuar.
+
+## Qué se exporta
+
+- Opción múltiple, lista desplegable y casillas de verificación, con una o varias respuestas correctas.
+- Los elementos que requieren intervención manual se marcan en el GIFT con comentarios `// REVISAR`.
+- Para leer las respuestas correctas, el formulario debe estar configurado como **cuestionario**.
+
+## Limitaciones
+
+- Apps Script no permite leer las respuestas correctas de las cuadrículas ni de las preguntas de respuesta corta. Los párrafos se exportan como ensayo.
+- Las ejecuciones de Apps Script tienen un límite de tiempo (6 minutos en cuentas habituales). El script se detiene a los 5 y permite continuar.
+- La lógica de conversión es la misma que la del repositorio [google-forms-a-moodle-gift](https://github.com/jmesa65/google-forms-a-moodle-gift), pero está duplicada para que este script funcione pegando un solo archivo.
+
+## Licencia
+
+GNU Affero General Public License v3 (AGPL v3).
