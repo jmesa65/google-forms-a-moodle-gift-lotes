@@ -34,8 +34,8 @@
 const HOJA = 'Formularios';
 
 // Columnas de la hoja de control (empiezan en 1).
-const COL = { MARCA: 1, NOMBRE: 2, CARPETA: 3, MODIFICADO: 4, ENLACE: 5, ID: 6, ESTADO: 7, RESULTADO: 8 };
-const CABECERA = ['Exportar', 'Formulario', 'Carpeta', 'Modificado', 'Abrir', 'ID', 'Estado', 'Resultado'];
+const COL = { MARCA: 1, NOMBRE: 2, ESTADO: 3, RESULTADO: 4, CARPETA: 5, MODIFICADO: 6, ENLACE: 7, ID: 8 };
+const CABECERA = ['Exportar', 'Formulario', 'Estado', 'Resultado', 'Carpeta', 'Modificado', 'Abrir', 'ID'];
 
 // Carpeta de Drive que se crea por defecto para guardar los resultados.
 const CARPETA_POR_DEFECTO = 'Exportaciones Forms a Moodle';
@@ -84,7 +84,9 @@ function listarFormularios() {
     // Recuerda marcas y estados anteriores, indexados por ID de formulario
     const previo = {};
     const ultima = hoja.getLastRow();
-    if (ultima > 1) {
+    const cabeceraActual = ultima > 0 ? hoja.getRange(1, 1, 1, CABECERA.length).getValues()[0] : [];
+    const mismaDisposicion = CABECERA.every(function (t, i) { return cabeceraActual[i] === t; });
+    if (ultima > 1 && mismaDisposicion) {
       hoja.getRange(2, 1, ultima - 1, CABECERA.length).getValues().forEach(function (f) {
         const id = f[COL.ID - 1];
         if (id) previo[id] = { marca: f[COL.MARCA - 1] === true, estado: f[COL.ESTADO - 1], resultado: f[COL.RESULTADO - 1] };
@@ -122,7 +124,7 @@ function listarFormularios() {
 
     const filas = lista.map(function (f) {
       const p = previo[f.id] || { marca: false, estado: '', resultado: '' };
-      return [p.marca, f.nombre, f.carpeta, f.modificado, f.url, f.id, p.estado, p.resultado];
+      return [p.marca, f.nombre, p.estado, p.resultado, f.carpeta, f.modificado, f.url, f.id];
     });
 
     hoja.getRange(1, 1, 1, CABECERA.length).setValues([CABECERA]).setFontWeight('bold');
@@ -130,15 +132,15 @@ function listarFormularios() {
     hoja.getRange(2, COL.MARCA, filas.length, 1).insertCheckboxes();
     hoja.getRange(2, COL.MODIFICADO, filas.length, 1).setNumberFormat('dd/MM/yyyy HH:mm');
 
-    // Presentación: fila fija, anchos, ID oculto y filtro para buscar por nombre
+    // Presentación: fila fija, anchos, ID oculto (última columna) y filtro para buscar por nombre
     hoja.setFrozenRows(1);
     hoja.setColumnWidth(COL.MARCA, 70);
     hoja.setColumnWidth(COL.NOMBRE, 320);
+    hoja.setColumnWidth(COL.ESTADO, 380);
+    hoja.setColumnWidth(COL.RESULTADO, 260);
     hoja.setColumnWidth(COL.CARPETA, 160);
     hoja.setColumnWidth(COL.MODIFICADO, 130);
     hoja.setColumnWidth(COL.ENLACE, 90);
-    hoja.setColumnWidth(COL.ESTADO, 300);
-    hoja.setColumnWidth(COL.RESULTADO, 200);
     hoja.hideColumns(COL.ID);
     hoja.getRange(1, 1, filas.length + 1, CABECERA.length).createFilter();
 
