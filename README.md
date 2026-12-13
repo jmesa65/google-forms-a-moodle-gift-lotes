@@ -18,15 +18,33 @@ Autor: [Joaquín Mesa](https://educaptic.wordpress.com/) · Licencia: [AGPL v3](
 
 1. Crea una hoja de cálculo nueva en Google Sheets.
 2. Ve a **Extensiones → Apps Script**, borra el contenido, pega el contenido de [`Code.gs`](Code.gs) y guarda.
+
+![Captura con el menú "Extensiones" de la hoja de cálculo y la opción "Apps Script" marcada.](docs/hoja%20de%20c%C3%A1lculo_men%C3%BA_extensiones.jpg)
+
+![Captura de Apps Script, con el lugar donde copiar el código y con el botón de "Guardar" marcado.](docs/hoja%20de%20c%C3%A1lculo_apps_script.jpg)
+
 3. Recarga la hoja de cálculo. Aparecerá el menú **Formularios a Moodle**.
+
+![Captura del nuevo menú "Formularios a Moodle".](docs/hoja%20de%20c%C3%A1lculo_men%C3%BA_formularios%20a%20Moodle.jpg)
+
 4. La primera vez, Google pedirá autorización (Formularios, Drive y Hojas de cálculo).
 
 ## Uso
 
 1. **Formularios a Moodle → Listar mis formularios.** Se rellena la hoja *Formularios* con todos tus formularios de Drive, los más recientes primero.
+
+![Captura de una generación de "Listar mis formularios" en proceso del script.](docs/hoja%20de%20c%C3%A1lculo_men%C3%BA_listar%20formularios%20a%20Moodle.jpg)
+
+![Captura de una generación de "Listar mis formularios" una vez ejecutado el script.](docs/hoja%20de%20c%C3%A1lculo_men%C3%BA_listar%20formularios%20a%20Moodle2.jpg)
+
 2. Marca la casilla **Exportar** de los que quieras. Puedes filtrar por nombre con el filtro de la hoja y usar **Marcar todos los visibles**.
 3. Elige **Exportar marcados a GIFT (Moodle)** o **Exportar marcados a Hoja de cálculo**.
+
+![Captura de "Exportar..." y sus opciones, así como la opción de "Elegir carpeta de resultados".](docs/hoja%20de%20c%C3%A1lculo_casilla%20exportar.jpg)
+
 4. Los archivos se guardan en la carpeta *Exportaciones Forms a Moodle* de tu Drive (o en otra que elijas con **Elegir carpeta de resultados**). Las columnas *Estado* y *Resultado* indican el resultado de cada formulario, con enlace al archivo.
+
+![Captura de las columnas "Estado" y "Resultado".](docs/hoja%20de%20c%C3%A1lculo_exportar_resultados2.jpg)
 
 Si la ejecución se interrumpe por tiempo, los formularios sin procesar siguen marcados: vuelve a ejecutar la exportación para continuar.
 
