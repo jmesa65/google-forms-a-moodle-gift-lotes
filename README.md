@@ -37,12 +37,11 @@ Autor: [Joaquín Mesa](https://educaptic.wordpress.com/) · Licencia: [AGPL v3](
 
 ![Captura de una generación de "Listar mis formularios" una vez ejecutado el script.](docs/hoja%20de%20c%C3%A1lculo_men%C3%BA_listar%20formularios%20a%20Moodle2.jpg)
 
-2. Marca la casilla **Exportar** de los que quieras. Puedes filtrar por nombre con el filtro de la hoja y usar **Marcar todos los visibles**.
-3. Elige **Exportar marcados a GIFT (Moodle)** o **Exportar marcados a Hoja de cálculo**.
+2. Marca la casilla **Exportar** de los que quieras. Puedes filtrar por nombre con el filtro de la hoja y usar **Marcar todos los visibles**. Elige **Exportar marcados a GIFT (Moodle)** o **Exportar marcados a Hoja de cálculo**. Los archivos se guardan en la carpeta *Exportaciones Forms a Moodle* de tu Drive (o en otra que elijas con **Elegir carpeta de resultados**). 
 
 ![Captura de "Exportar..." y sus opciones, así como la opción de "Elegir carpeta de resultados".](docs/hoja%20de%20c%C3%A1lculo_casilla%20exportar.jpg)
 
-4. Los archivos se guardan en la carpeta *Exportaciones Forms a Moodle* de tu Drive (o en otra que elijas con **Elegir carpeta de resultados**). Las columnas *Estado* y *Resultado* indican el resultado de cada formulario, con enlace al archivo.
+3. Las columnas *Estado* y *Resultado* indican el resultado de cada formulario, con enlace al archivo.
 
 ![Captura de las columnas "Estado" y "Resultado".](docs/hoja%20de%20c%C3%A1lculo_exportar_resultados2.jpg)
 
