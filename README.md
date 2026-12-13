@@ -1,6 +1,6 @@
 # Google Forms a Moodle (GIFT) por lotes
 
-Hoja de control en Google Sheets para exportar **varios formularios de Google Forms a la vez** a formato GIFT (Moodle) o a una hoja de cálculo. Listas tus formularios, marcas los que quieres y exportas.
+Hoja de control en Google Sheets para exportar **varios formularios de Google Forms a la vez** a formato GIFT (Moodle) o a una hoja de cálculo. Lista tus formularios, marca los que quieras y exporta.
 
 Es la versión **por lotes** del proyecto [google-forms-a-moodle-gift](https://github.com/jmesa65/google-forms-a-moodle-gift), pensada para quien necesita convertir muchos cuestionarios. Aquella versión previa sigue disponible y es la adecuada para conversiones individuales o para pocos cuestionarios.
 
@@ -37,15 +37,13 @@ Autor: [Joaquín Mesa](https://educaptic.wordpress.com/) · Licencia: [AGPL v3](
 
 ![Captura de una generación de "Listar mis formularios" una vez ejecutado el script.](docs/hoja%20de%20c%C3%A1lculo_men%C3%BA_listar%20formularios%20a%20Moodle2.jpg)
 
-2. Marca la casilla **Exportar** de los que quieras. Puedes filtrar por nombre con el filtro de la hoja y usar **Marcar todos los visibles**. Elige **Exportar marcados a GIFT (Moodle)** o **Exportar marcados a Hoja de cálculo**. Los archivos se guardan en la carpeta *Exportaciones Forms a Moodle* de tu Drive (o en otra que elijas con **Elegir carpeta de resultados**). 
+2. Marca la casilla **Exportar** de los que quieras. Puedes filtrar por nombre con el filtro de la hoja y usar **Marcar todos los visibles**. Elige **Exportar marcados a GIFT (Moodle)** o **Exportar marcados a Hoja de cálculo**. Los archivos se guardan en la carpeta *Exportaciones Forms a Moodle* de tu Drive (o en otra que elijas con **Elegir carpeta de resultados**). Si la ejecución se interrumpe por tiempo, los formularios sin procesar siguen marcados: vuelve a ejecutar la exportación para continuar.
 
 ![Captura de "Exportar..." y sus opciones, así como la opción de "Elegir carpeta de resultados".](docs/hoja%20de%20c%C3%A1lculo_casilla%20exportar.jpg)
 
 3. Las columnas *Estado* y *Resultado* indican el resultado de cada formulario, con enlace al archivo.
 
 ![Captura de las columnas "Estado" y "Resultado".](docs/hoja%20de%20c%C3%A1lculo_exportar_resultados2.jpg)
-
-Si la ejecución se interrumpe por tiempo, los formularios sin procesar siguen marcados: vuelve a ejecutar la exportación para continuar.
 
 ## Qué se exporta
 
