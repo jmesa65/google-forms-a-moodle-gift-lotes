@@ -1,5 +1,5 @@
 # Google Forms a Moodle (GIFT) por lotes
-[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25662371.svg)](https://doi.org/10.5281/zenodo.25662371)****
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25662371.svg)](https://doi.org/10.5281/zenodo.25662371)
 
 Hoja de control en Google Sheets para exportar **varios formularios de Google Forms a la vez** a formato GIFT (Moodle) o a una hoja de cálculo. Lista tus formularios, marca los que quieras y exporta.
 
