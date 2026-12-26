@@ -9,7 +9,8 @@ authors:
     affiliation: "Instituto Provincial de Educación Permanente (Andalucía)"
 license: AGPL-3.0-only
 repository-code: "https://github.com/jmesa65/google-forms-a-moodle-gift-lotes"
-version: "1.0.0"
+doi: 10.5281/zenodo.25662371
+version: "1.0.1"
 date-released: "2026-12-26"
 keywords:
   - Moodle
